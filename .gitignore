@@ -1,0 +1,26 @@
+# Diretórios e arquivos do Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Arquivos de variáveis sensíveis
+*.tfvars
+*.tfvars.json
+
+# Arquivos de override locais
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Arquivos de backup
+*.backup
+*.bak
+
+# Arquivos do sistema/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
